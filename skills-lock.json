@@ -15,6 +15,104 @@
       "skillPath": "archify-pr/SKILL.md",
       "source": "tt-a1i/archify",
       "sourceType": "github"
+    },
+    "criterion-referenced-rubric-generator": {
+      "commit": "17b648edd3aeab085f3cae80c5c0d769b71cf7c1",
+      "computedHash": "5b6e0775eb3943a7372dadd8d9afabc1ab9ce0c59c6a6899fc3e890811a74497",
+      "skillPath": "skills/curriculum-assessment/criterion-referenced-rubric-generator/SKILL.md",
+      "source": "GarethManning/education-agent-skills",
+      "sourceType": "github"
+    },
+    "data-storytelling": {
+      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "computedHash": "ddf010accb6f29bb6c751f216b6423af74d20c025b4188762d25c1e71081af01",
+      "skillPath": "plugins/business-analytics/skills/data-storytelling/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "dummy-dataset": {
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "computedHash": "0f7e9fd4ae4acac83111b965c82b860080e00c0d2aab840160f39354c2041dfe",
+      "skillPath": "pm-execution/skills/dummy-dataset/SKILL.md",
+      "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    },
+    "explore-data": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "computedHash": "d70b247b5675b4bcd7f3c2921f0d4b230f967288ad7c4e66fe553ea682a8ab2f",
+      "skillPath": "data/skills/explore-data/SKILL.md",
+      "source": "anthropics/knowledge-work-plugins",
+      "sourceType": "github"
+    },
+    "internal-comms": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "a864e111fed981a514102493dafd2bf426929af06cf35e8943ccbdeb4be65724",
+      "skillPath": "skills/internal-comms/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "prioritization-frameworks": {
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "computedHash": "9a7522edc87318152be2ce3a001b6ae9c7b0f964a119d643729605de4ef82db0",
+      "skillPath": "pm-execution/skills/prioritization-frameworks/SKILL.md",
+      "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    },
+    "professional-development-session-designer": {
+      "commit": "17b648edd3aeab085f3cae80c5c0d769b71cf7c1",
+      "computedHash": "9cd1f617fcfd3795ebe45263ea3289e1a2aa0d4329c45a1f0a2fd148c6c9a169",
+      "skillPath": "skills/professional-learning/professional-development-session-designer/SKILL.md",
+      "source": "GarethManning/education-agent-skills",
+      "sourceType": "github"
+    },
+    "prompt-literacy-sequence-designer": {
+      "commit": "17b648edd3aeab085f3cae80c5c0d769b71cf7c1",
+      "computedHash": "ecf00be290d6f727265523ad2213f38aed39e6ead06628fdfd91c66229c9fa3c",
+      "skillPath": "skills/ai-literacy/prompt-literacy-sequence-designer/SKILL.md",
+      "source": "GarethManning/education-agent-skills",
+      "sourceType": "github"
+    },
+    "prompt-master": {
+      "commit": "b9f82f6173b93bc6a2663c131262aa49150ca045",
+      "computedHash": "44c5e60d3a4985a8d2287cf2cc0bc837089914e72a61220852fe7d5c45ececc1",
+      "skillPath": "SKILL.md",
+      "source": "nidhinjs/prompt-master",
+      "sourceType": "github"
+    },
+    "survey-design": {
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "computedHash": "8e0d31efe39865933e0ebcd52deb69e8b9ac25b606020c8c8d14e5bee4972a75",
+      "skillPath": "pm-market-research/skills/survey-design/SKILL.md",
+      "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    },
+    "turkish-native": {
+      "commit": "6c25f8cbed384763abd33cfa94110ccb8d96d349",
+      "computedHash": "981324ee5225e94829e5adb38a54b924c3f12dedf3250a2e42e3e220d1ffe0a6",
+      "skillPath": "SKILL.md",
+      "source": "oguzhankayan/turkish-native",
+      "sourceType": "github"
+    },
+    "user-stories": {
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "computedHash": "6459465d5eaa1d61b5af3b20e97545a480c0c2bd05023e7bb1b88049886b92ad",
+      "skillPath": "pm-execution/skills/user-stories/SKILL.md",
+      "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    },
+    "validate-data": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "computedHash": "987f2eed5fcb84cc84f62f3c38636dffffe0356c8b1caa36bd152568987e25c3",
+      "skillPath": "data/skills/validate-data/SKILL.md",
+      "source": "anthropics/knowledge-work-plugins",
+      "sourceType": "github"
+    },
+    "worked-example-fading-designer": {
+      "commit": "17b648edd3aeab085f3cae80c5c0d769b71cf7c1",
+      "computedHash": "7491b7a020ba35561704f3e7fe4f28edd029cbb67131bbbe46ba230012e734bc",
+      "skillPath": "skills/memory-learning-science/worked-example-fading-designer/SKILL.md",
+      "source": "GarethManning/education-agent-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
